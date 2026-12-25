@@ -1,0 +1,45 @@
+{
+  "name": "mcp-usdt-aml-check",
+  "version": "1.0.0",
+  "mcpName": "io.github.turnazeynep081/mcp-usdt-aml-check",
+  "description": "Check USDT wallet addresses against AML risk heuristics (offline).",
+  "keywords": [
+    "aml",
+    "usdt",
+    "aml-check",
+    "wallet",
+    "trc20",
+    "crypto",
+    "mcp",
+    "wallet-risk",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Zeynep Turna",
+    "email": "turnazeynep081@users.noreply.github.com"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-usdt-aml-check": "index.mjs"
+  },
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/turnazeynep081/mcp-usdt-aml-check.git"
+  },
+  "homepage": "https://amlscanwallet.top"
+}

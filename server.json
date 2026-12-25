@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turnazeynep081/mcp-usdt-aml-check",
+  "title": "USDT AML Check",
+  "description": "Check USDT wallet addresses against AML risk heuristics (offline).",
+  "version": "1.0.0",
+  "websiteUrl": "https://amlscanwallet.top",
+  "repository": {
+    "url": "https://github.com/turnazeynep081/mcp-usdt-aml-check",
+    "source": "github",
+    "id": "1511237440"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-usdt-aml-check",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx"
+    }
+  ]
+}
